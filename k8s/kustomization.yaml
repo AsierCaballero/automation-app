@@ -1,0 +1,15 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+resources:
+  - deployment.yaml
+  - service.yaml
+  - ingress.yaml
+  - configmap.yaml
+
+commonLabels:
+  app: automation-app
+  managed-by: kustomize
+
+commonAnnotations:
+  description: "Automation App - DevOps automation with CLI + Web Dashboard"
