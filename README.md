@@ -1,20 +1,40 @@
-# Automation App ⚡
+# Automation App
 
-DevOps automation with CLI + Web Dashboard.
+[![Python](https://img.shields.io/badge/python-3.11+-blue?logo=python&logoColor=white)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.109-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Docker](https://img.shields.io/badge/docker-ready-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
+[![License](https://img.shields.io/github/license/AsierCaballero/automation-app?color=blue)](LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/AsierCaballero/automation-app/ci.yml?branch=main&logo=github&logoColor=white)](https://github.com/AsierCaballero/automation-app/actions)
+
+DevOps automation with CLI and web dashboard.
+
+## Features
+
+- **CLI interface** - manage tasks, authentication, and scheduling from the terminal
+- **Web dashboard** - real-time monitoring and task management via browser
+- **REST API** - full CRUD for tasks with JSON responses
+- **Cron scheduling** - schedule tasks using standard cron expressions
+- **Docker support** - ready-to-use containers for dev and production
+- **Kubernetes manifests** - deploy on any K8s cluster
+- **Terraform module** - deploy to AWS ECS Fargate
+- **Authentication** - user management with JWT tokens
 
 ## Quick Start
 
 ### Docker (recommended)
+
 ```bash
 docker-compose up -d
 ```
 
 ### Production Docker
+
 ```bash
 docker-compose -f docker-compose.prod.yml up -d
 ```
 
 ### Local
+
 ```bash
 pip install -r requirements.txt
 python cli.py web serve
