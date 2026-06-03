@@ -1,6 +1,6 @@
 FROM python:3.11-slim
 
-LABEL maintainer="Automation Dev <developer@example.com>"
+LABEL maintainer="Asier Caballero <asier.caballero1@gmail.com>"
 LABEL description="DevOps automation CLI + Web Dashboard"
 
 WORKDIR /app

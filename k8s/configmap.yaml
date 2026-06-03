@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: automation-config
+  labels:
+    app: automation-app
+data:
+  DATABASE_URL: sqlite:///./automation.db
+  APP_PORT: "8000"
+  LOG_LEVEL: INFO
+  DEFAULT_TIMEOUT: "300"
+  ENABLE_SCHEDULING: "true"
+  CORS_ORIGINS: http://localhost:3000
+  SECRET_KEY: change-me-in-production
